@@ -1,0 +1,1 @@
+reorganized the all css related notes
