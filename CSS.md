@@ -1,1 +1,1 @@
-reorganized the all css related notes
+To reorganiz the all css related notes
