@@ -1,11 +1,5 @@
-## Semantic 
-
-### Reading
-
-[HTML Best Practices](https://github.com/hail2u/html-best-practices)
-
-
-### In Head
+## Basics
+### Head
 
 `head` link, metadata, title, script, style sheets. like header files in C/C++
 `link` multiple occurs in `head`
@@ -108,3 +102,7 @@
 `kbd` keyboard input element, e.g. `<kbd>Ctrl</kbd> + <kbd>S</kbd>`
 
 `samp` identify sample output from a computer program. It is usually displayed in the browser's default monotype font (such as Lucida Console).
+
+
+## Reading
+
