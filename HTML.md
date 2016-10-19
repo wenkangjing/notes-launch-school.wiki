@@ -1,9 +1,15 @@
 ## Semantic 
 
+## Reading
+
+[HTML Best Practices](https://github.com/hail2u/html-best-practices)
+---
+
 ### In Head
 
 `head`: link, metadata, title, script, style sheets. like header files in C/C++
 `link`: multiple occurs in `head`
+---
 
 ### Large Pieces
 
@@ -22,6 +28,7 @@
 `nav`: navigation, usually contains `ul`, `li`
 
 `address` supplies contact information for its nearest 'article' or 'body' ancestor; in the latter case, it applies to the whole document. Can be placed inside `footer`. rendered `i` or `em`
+---
 
 ### Commonly Used
 
@@ -46,6 +53,7 @@
 `br` line break, not for gap between elements
 
 `details`: contains`summary `element, click to view detailed info
+---
 
 ### List
 
@@ -66,6 +74,7 @@
 `optgroup`: within `select`, to group `select`
 
 `input`
+---
 
 ### Table
 
@@ -76,6 +85,7 @@
 `tr`: table row
 
 `th`, `td`: header cell and normal data cell
+---
 
 ### others
 
@@ -104,8 +114,5 @@
 `samp`: identify sample output from a computer program. It is usually displayed in the browser's default monotype font (such as Lucida Console).
 
 
-## Tips
 
-## References
 
-[HTML Best Practices](https://github.com/hail2u/html-best-practices)
