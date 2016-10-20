@@ -28,7 +28,8 @@ Pros:
 Pros:
 - the parent element will expand to contain the floats
 
-**Be careful not to hide content or trigger unwanted scrollbars.**
+Cons:
+- Be careful not to hide content or trigger unwanted scrollbars.
 
 ### 3. Clearfix on parent
 - give parent a class name "clearfix"
