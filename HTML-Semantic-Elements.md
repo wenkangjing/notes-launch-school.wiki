@@ -1,11 +1,8 @@
-## Basics
 ### Head
 
-`head` link, metadata, title, script, style sheets. like header files in C/C++
-`link` multiple occurs in `head`
+`head` `link` `meta` `title` `script` `style` like header files in C/C++
 
-
-### Large Pieces
+### Sections
 
 `body` content of HTML document, only one.
 
@@ -13,47 +10,53 @@
 
 `article` can contain 'header', 'section', 'footer'
 
+
+
 `section`: A general rule is that the section element is appropriate only if the element's contents would be listed explicitly in the document's outline.
 
-`aside` sidebars, related links, etc
+`header`
 
-`figure` `figcaption`
+`footer`
+
+`h1 ~ h6` Avoid skipping heading levels. Just One `h1` per `section`.
+
+`aside` sidebars, related links, etc
 
 `nav` navigation, usually contains `ul`, `li`
 
 `address` supplies contact information for its nearest 'article' or 'body' ancestor; in the latter case, it applies to the whole document. Can be placed inside `footer`. rendered `i` or `em`
 
-### Commonly Used
+### Groupings
 
 `div` no special meaning at all
 
 `span` does not inherently represent anything
 
-`h1 ~ h6` Avoid skipping heading levels. Just One `h1` per `section`.
-
 `p` is paragraph
+
+`hr` Represents a paragraph-level thematic break. The "paragraph-level" bit means between blocks of text
 
 `blockquote` is quotation `cite` attribute providing source URL, rendered indent
 
-`q` short inline quote wrapped by ""
-
-`cite` wrapped by [], e.g. `<cite>[ISO-0000]</cite>.`
-
-`code` 
-
-`time` machine-readable translation
-
-`br` line break, not for gap between elements
-
-`details` contains`summary `element, click to view detailed info
+`figure` `figcaption`
 
 ### List
 
 `dl` `dt` `dd` description list, aka definition list
 
-`dfn` 
-
 `ul` `ol` `li` list elements, rendered indent
+
+### Table
+
+`table` `thead` `tbody`* `tfoot`
+
+`caption` for `table` only
+
+`tr` table row
+
+`th` `td` header cell and normal data cell
+
+`col` `colgroup`
 
 ### Form
 
@@ -65,43 +68,43 @@
 
 `optgroup` within `select`, to group `select`
 
-`input`
+`input` `button`
 
 `label` for attribute, ref by ID or wrap control. 
 
-### Table
+`textarea`
 
-`table` contains `thead`, `tbody`, `tfoot`
+### Text level
 
-`caption` for `table` only
+`a` `em`/`i` `strong`/`b` 
 
-`tr` table row
+`u` underline, `s` strikethrough, `del` line through
 
-`th` `td` header cell and normal data cell
-
-### others
-
-`abbr` Many user agents present this as a tooltip. 
+`sub` shorter n smaller , `sup` higher n smaller
 
 `small` smaller
 
-`strong` stronger, bold
+`q` short inline quote wrapped by ""
 
-`sub` shorter, smaller
+`cite` wrapped by [], e.g. `<cite>[ISO-0000]</cite>.`
 
-`sup` higher, smaller
+`br` line break, not for gap between elements
 
-`u` underline
+`code` 
 
-`s` strikethrough, like `del`
+`time` machine-readable translation
 
-`del` line through
+`dfn` 
 
 `abbr` Many user agents present this as a tooltip. 
 
 `kbd` keyboard input element, e.g. `<kbd>Ctrl</kbd> + <kbd>S</kbd>`
 
 `samp` identify sample output from a computer program. It is usually displayed in the browser's default monotype font (such as Lucida Console).
+
+### others
+
+`details` contains`summary `element, click to view detailed info
 
 
 ## DO NOT
