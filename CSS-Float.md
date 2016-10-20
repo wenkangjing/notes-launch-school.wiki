@@ -8,13 +8,7 @@ https://css-tricks.com/all-about-floats
 
 ### 2. Multiple rows
 
-e.g. 3 images a row
-
-```css
-img:nth-of-type(3n):after{
-  clear:both;
-}
-```
+----
 
 ## Ways to clear float
 
