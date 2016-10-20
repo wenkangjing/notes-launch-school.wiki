@@ -36,6 +36,10 @@ A review and summary of notes taking on Launch School
 
 [css tools](http://www.cssmatic.com/)
 
+[float](https://css-tricks.com/almanac/properties/f/float/)
+
+[Display](https://css-tricks.com/almanac/properties/d/display/)
+
 ## Misc.
 
 [Web Safe Font](http://web.mit.edu/jmorzins/www/fonts.html)
