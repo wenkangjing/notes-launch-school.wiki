@@ -4,10 +4,9 @@ https://css-tricks.com/all-about-floats
 
 ## Layout
 
-### Sidebar
+### 1. Sidebar
 
-
-### Multiple rows
+### 2. Multiple rows
 
 e.g. 3 images a row
 
@@ -19,9 +18,9 @@ img:nth-of-type(3n):after{
 
 ## Ways to clear float
 
-## Add empty div after last float
-- add a empty div element after the last float element
-- set clear:both on it
+### 1. Add empty div after last float
+  - add a empty div element after the last float element
+  - set clear:both on it
 
 `<div style="clear: both;"></div>`
 
@@ -29,7 +28,7 @@ Pros:
 - div has no browser default styling
 - div gets the job done and doesn't hurt anybody
 
-## Set overflow on parent
+### 2. Set overflow on parent
 - set parent element overflow:hidden
 
 Pros:
@@ -37,7 +36,7 @@ Pros:
 
 **Be careful not to hide content or trigger unwanted scrollbars.**
 
-### Clearfix on parent
+### 3. Clearfix on parent
 - give parent a class name "clearfix"
 
 ```css
